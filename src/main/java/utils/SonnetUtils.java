@@ -8,6 +8,9 @@ GeeksForGeeks Java Regular Expressions
 import java.util.regex.Pattern;
 import java.util.regex.Matcher;
 
+/**
+ * Contains complex functions to facilitate a SonnetGame. (sonnet truncation, word conversion to underscores for guessing, etc.)
+ */
 public class SonnetUtils {
 
     /**
@@ -28,7 +31,7 @@ public class SonnetUtils {
      * @return New string of words that is randomly limited to a certain length.
      */
     public static String capWordsToRandomLength(String words) {
-        if (words.isEmpty()) return "";
+        if (words.isBlank()) return "";
 
         // split by whitespaces
         String[] wordArray = words.split("[\\s]+");
