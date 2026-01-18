@@ -1,0 +1,1 @@
+My test files are located in /src/test which use JUnit.
