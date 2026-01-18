@@ -17,18 +17,23 @@ public class SonnetUtilsTest {
     }
 
     @Test
-    public void splitWordsToLengthTest() {
-        assertEquals("bunny", SonnetUtils.splitWordsToLength("bunny", 1));
+    public void capWordsToLengthTest() {
+
+        // empty edge cases
+        assertEquals("", SonnetUtils.capWordsToLength("", 0));
+        assertEquals("", SonnetUtils.capWordsToLength("", 1));
+
+        assertEquals("bunny", SonnetUtils.capWordsToLength("bunny", 1));
 
         // spaces should not affect words
-        assertEquals("hopper", SonnetUtils.splitWordsToLength("hopper    ", 1));
+        assertEquals("hopper!>", SonnetUtils.capWordsToLength("hopper!>    ", 1));
 
         // zero case should be empty
-        assertEquals("", SonnetUtils.splitWordsToLength("carrot", 0));
+        assertEquals("", SonnetUtils.capWordsToLength("carrot", 0));
 
-        assertEquals("bunny", SonnetUtils.splitWordsToLength("bunny  hopper", 1));
+        assertEquals("bunny", SonnetUtils.capWordsToLength("bunny  hopper", 1));
 
-        assertEquals("bunny hopper fun", SonnetUtils.splitWordsToLength("bunny hopper", 2));
+        assertEquals("bunny hopper", SonnetUtils.capWordsToLength("bunny hopper  fun", 2));
 
     }
 }
