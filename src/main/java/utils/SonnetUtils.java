@@ -1,11 +1,12 @@
 package utils;
 
 public class SonnetUtils {
-    public String wordToUnderScore() {
+    public String stringToUnderScore(String str) {
 
         return "";
     }
-    public void splitStringToRandomLength() {
+    public String splitStringToRandomLength(String str) {
 
+        return "";
     }
 }
