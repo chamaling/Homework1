@@ -26,7 +26,7 @@ the game for an END_COUNT amount of times (which is
 on default 3 as seen in SonnetGame.java).
 
 ## Testing
-Tests are located in /src/test. I used JUnit 6
+Tests are located in /src/test. I used JUnit 5
 in order to test the pure logic of the utility
 helpers for the sonnet game. This included the
 utility functions such as capWordsToLength (which is used to structure
