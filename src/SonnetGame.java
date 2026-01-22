@@ -8,7 +8,7 @@ import java.util.regex.Matcher;
  */
 public class SonnetGame {
 
-    private String sonnet;
+   final private String sonnet;
 
     /**
      * Creates a game given the sonnet that runs for END_COUNT many times.
@@ -52,12 +52,12 @@ public class SonnetGame {
             // regex helpers to extract last word
             // the last word chosen randomly will serve as the word with the underscores
             // for the player to guess
-            String lastWordRegex = "[^\\s]+[^\\s]$";
+            String lastWordRegex = "\\S+$";
             Pattern lastWordPattern = Pattern.compile(lastWordRegex);
             Matcher lastMatcher = lastWordPattern.matcher(truncatedSonnet);
 
             if (lastMatcher.find()) {
-                // extract mystery word for player to gues
+                // extract mystery word for player to guess
                 String mysteryWord = lastMatcher.group();
 
                 // build mystery sonnet (word with underscores) for player to guess

@@ -2,7 +2,7 @@
 This project solves the Prithee problem by breaking
 it down into three main components, Main, SonnetGame, and
 SonnetUtils. The game is initiated, a random word is chosen from the sonnet string,
-and a prompt is given asking for the word and it repeats until 3 are right
+and a prompt is given asking for the word, and it repeats until 3 are right
 or 3 are wrong.
 
 ### Main

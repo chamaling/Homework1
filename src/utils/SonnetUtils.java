@@ -34,7 +34,7 @@ public class SonnetUtils {
         if (words.isBlank()) return "";
 
         // split by whitespaces
-        String[] wordArray = words.split("[\\s]+");
+        String[] wordArray = words.split("\\s+");
         int randomLength = (int) (Math.random() * (wordArray.length)) + 1;
         return capWordsToLength(words, randomLength);
     }
@@ -50,7 +50,7 @@ public class SonnetUtils {
         if (length <= 0) return "";
 
         // match non-whitespace characters
-        Pattern wordPattern = Pattern.compile("[^\\s]+");
+        Pattern wordPattern = Pattern.compile("\\S+");
 
         Matcher wordMatcher = wordPattern.matcher(words);
 
